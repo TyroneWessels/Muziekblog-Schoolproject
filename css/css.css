@@ -1,0 +1,153 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #50589C;
+}
+
+header {
+    background-color: #350589;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 36px;
+    margin: 0;
+}
+
+p {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.2;
+    margin: 15px;
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 24px;
+    margin: 0;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 700px;
+    opacity: 0.3;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #50589C;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background-color: #350589;
+    padding: 20px;
+}
+
+header h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 36px;
+    margin: 0;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 10px 20px;
+}
+
+.album-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.album-card {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.album-card img {
+    width: 100%;
+    max-width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+.album-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.album-card h2 {
+    font-size: 1rem;
+    margin: 5px 0 0 0;
+}
+
+.album-card h2 span {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: normal;
+    color: #ccc;
+}
+
+
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    opacity: 0.7;
+}
+
+
+.review-page {
+    max-width: 700px;
+    margin: 20px auto;
+    background-color: #3C467B;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    line-height: 1.6;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    text-align: left;
+}
+
+.review-cover {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto 20px auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #ffd966;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
